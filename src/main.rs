@@ -333,7 +333,7 @@ fn launch_commiter() -> i32 {
             .args(&[
                 "commit",
                 "-m",
-                format!("{}\n\n{body}\n", t.first().expect("failed to get type")).as_str(),
+                format!("{}\n\n{body}\n\n", t.first().expect("failed to get type")).as_str(),
             ])
             .current_dir(".")
             .spawn()
